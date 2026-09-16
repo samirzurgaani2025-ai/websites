@@ -1,3 +1,4 @@
+shizuku_server
 # User manual
 
 [[toc]]
